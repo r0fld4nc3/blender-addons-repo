@@ -31,7 +31,7 @@
       "id": "native_looptools_menu",
       "name": "LoopTools Menu (Native)",
       "tagline": "LoopTools right-click menu for Blender's native C operators",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Artur Ros\u00e1rio",
       "license": [
@@ -43,8 +43,8 @@
         "Mesh"
       ],
       "archive_url": "./native_looptools_menu.zip",
-      "archive_size": 13703,
-      "archive_hash": "sha256:c8d28760c139a2036c34061a002015577b3b264e40f9783393de552ea0e3a07c"
+      "archive_size": 13818,
+      "archive_hash": "sha256:21fe37ae305eacbecd2097dbb0c0dec8e30abc6ee9622b2bdc1b329cc675cd71"
     }
   ]
 }
