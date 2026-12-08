@@ -27,7 +27,7 @@
       "id": "r0tools_simple_toolbox",
       "name": "r0Tools - Simple Toolbox",
       "tagline": "General workflow utilities",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "type": "add-on",
       "maintainer": "https://github.com/r0fld4nc3",
       "license": [
@@ -43,8 +43,8 @@
         "Pipeline"
       ],
       "archive_url": "./r0tools_simple_toolbox.zip",
-      "archive_size": 160712,
-      "archive_hash": "sha256:51de7ddf12c8b2c18e66f029dbba58e1d899236a3dc6f9343489b7d7ecdc90d9"
+      "archive_size": 160713,
+      "archive_hash": "sha256:48249034b7703e2169c2919ebc8eb5aaab1b1d063d6c0ab03688e894d6f4642e"
     }
   ]
 }
